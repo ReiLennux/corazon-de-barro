@@ -1,4 +1,4 @@
-# 🎨 Corazón de Barro - Plataforma de Artesanías Mexicanas
+# Corazón de Barro - Plataforma de Artesanías Mexicanas
 
 <div align="center">
 
@@ -8,15 +8,15 @@
 [![Stripe](https://img.shields.io/badge/Stripe-Integration-5469D4?logo=stripe)](https://stripe.com)
 [![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=github-actions)](https://github.com/features/actions)
 
-**Una plataforma digital moderna para llevar la artesanía mexicana al mundo** 🌍
+**Una plataforma digital moderna para llevar la artesanía mexicana al mundo**
 
-[Características](#características) • [Tech Stack](#-tech-stack) • [Instalación](#-instalación) • [Estructura](#-estructura-del-proyecto) • [Equipo](#-equipo)
+[Características](#características) • [Tech Stack](#tech-stack) • [Instalación](#instalación) • [Estructura](#estructura-del-proyecto) • [Equipo](#equipo)
 
 </div>
 
 ---
 
-## 📖 Descripción
+## Descripción
 
 **Corazón de Barro** es una plataforma de e-commerce diseñada para empoderar a artesanos mexicanos, permitiéndoles comercializar sus productos auténticos a nivel nacional e internacional. El proyecto combina una interfaz moderna y responsiva con un backend robusto, integrando pasarelas de pago seguras, gestión de inventario y análisis de ventas.
 
@@ -24,30 +24,30 @@ Desarrollado bajo metodología **SCRUM** por estudiantes de la **Universidad Tec
 
 ---
 
-## ✨ Características
+## Características
 
 ### Para Clientes
-- 🛍️ **Catálogo Digital Interactivo** - Explora artesanías con descripciones y contexto cultural
-- 🔍 **Filtrado Avanzado** - Encuentra productos por categoría, precio y más
-- 🛒 **Carrito de Compras** - Gestión intuitiva de compras
-- 💳 **Pagos Seguros** - Integración con Stripe (PCI DSS compliant)
-- 📱 **Diseño Responsivo** - Funciona perfectamente en cualquier dispositivo
-- 🔐 **Autenticación Segura** - Login con JWT y cifrado de datos
+- **Catálogo Digital Interactivo** - Explora artesanías con descripciones y contexto cultural
+- **Filtrado Avanzado** - Encuentra productos por categoría, precio y más
+- **Carrito de Compras** - Gestión intuitiva de compras
+- **Pagos Seguros** - Integración con Stripe (PCI DSS compliant)
+- **Diseño Responsivo** - Funciona perfectamente en cualquier dispositivo
+- **Autenticación Segura** - Login con JWT y cifrado de datos
 
 ### Para Artesanos
-- 📦 **Gestión de Inventario** - Publica y actualiza tus productos
-- 📊 **Análisis de Ventas** - Visualiza tu desempeño
-- 👥 **Panel de Control** - Gestiona órdenes y envíos
+- **Gestión de Inventario** - Publica y actualiza tus productos
+- **Análisis de Ventas** - Visualiza tu desempeño
+- **Panel de Control** - Gestiona órdenes y envíos
 
 ### Para Administradores
-- 📈 **Dashboard Analítico** - KPIs, ventas totales, mejores productos
-- 📋 **Gestión de Pedidos** - Supervisa todas las transacciones
-- 👤 **Control de Usuarios** - Administra artesanos y clientes
-- 📊 **Reportes Detallados** - Exporta datos para análisis
+- **Dashboard Analítico** - KPIs, ventas totales, mejores productos
+- **Gestión de Pedidos** - Supervisa todas las transacciones
+- **Control de Usuarios** - Administra artesanos y clientes
+- **Reportes Detallados** - Exporta datos para análisis
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 ### Vista del Catálogo
 ![Catálogo de Artesanías](./public/screenshots/catalog.png)
@@ -71,7 +71,7 @@ Desarrollado bajo metodología **SCRUM** por estudiantes de la **Universidad Tec
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 ```
@@ -104,7 +104,7 @@ Desarrollado bajo metodología **SCRUM** por estudiantes de la **Universidad Tec
 
 ---
 
-## 🚀 Instalación
+## Instalación
 
 ### Prerequisitos
 - Node.js 20.x o superior
@@ -141,7 +141,7 @@ npm run preview  # Preview local del build
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 src/
@@ -204,18 +204,18 @@ La aplicación sigue una **arquitectura en capas** con separación clara de resp
 
 ---
 
-## 🔐 Seguridad
+## Seguridad
 
-- ✅ **JWT Authentication** - Tokens seguros para sesiones
-- ✅ **HTTPS Only** - Comunicación cifrada
-- ✅ **PCI DSS Compliant** - Cumplimiento de estándares de pago
-- ✅ **CORS Configurado** - Validación de origen de solicitudes
-- ✅ **Sanitización de Inputs** - Prevención de XSS
-- ✅ **Password Hashing** - Contraseñas cifradas en backend
+- **JWT Authentication** - Tokens seguros para sesiones
+- **HTTPS Only** - Comunicación cifrada
+- **PCI DSS Compliant** - Cumplimiento de estándares de pago
+- **CORS Configurado** - Validación de origen de solicitudes
+- **Sanitización de Inputs** - Prevención de XSS
+- **Password Hashing** - Contraseñas cifradas en backend
 
 ---
 
-## 📊 Metodología - SCRUM
+## Metodología - SCRUM
 
 Este proyecto fue desarrollado usando metodología **SCRUM** con sprints de 1-2 semanas:
 
@@ -237,7 +237,7 @@ Este proyecto fue desarrollado usando metodología **SCRUM** con sprints de 1-2 
 
 ---
 
-## 🎯 Objetivos del Proyecto
+## Objetivos del Proyecto
 
 ### General
 Diseñar, desarrollar e implementar una plataforma web para la comercialización de artesanías mexicanas, aumentando la visibilidad, accesibilidad y oportunidades de venta para artesanos a nivel nacional e internacional.
@@ -253,9 +253,11 @@ Diseñar, desarrollar e implementar una plataforma web para la comercialización
 
 ---
 
-## 📚 Documentación
+## Documentación
 
 Documentación completa disponible en:
+- [Arquitectura del proyecto](docs/ARQUITECTURA.md)
+- [Variables de entorno de ejemplo](.env.example)
 - Justificación de frameworks (Frontend/Backend)
 - Casos de uso y diagramas
 - Arquitectura y estructura de datos
@@ -264,7 +266,7 @@ Documentación completa disponible en:
 
 ---
 
-## 🚢 Deployment
+## Deployment
 
 ### Desarrollo
 ```bash
@@ -284,7 +286,7 @@ npm run dev
 
 ---
 
-## 🤝 Contribuir
+## Contribuir
 
 Este es un proyecto académico completado. Para cambios o mejoras, crea un fork y abre un pull request.
 
@@ -297,12 +299,12 @@ Este es un proyecto académico completado. Para cambios o mejoras, crea un fork 
 
 ---
 
-## 👥 Equipo
+## Equipo
 
-Desarrollado por estudiantes de la **Universidad Tecnológica de Tula-Tepeji**  
-**Carrera**: Tecnologías de la Información  
-**Área**: Desarrollo de Software Multiplataforma  
-**Grupo**: 10IDGS-G1  
+Desarrollado por estudiantes de la **Universidad Tecnológica de Tula-Tepeji**
+**Carrera**: Tecnologías de la Información
+**Área**: Desarrollo de Software Multiplataforma
+**Grupo**: 10IDGS-G1
 **Profesor**: Juan Carlos Benítez Reyes
 
 | Nombre | Rol | GitHub |
@@ -314,23 +316,23 @@ Desarrollado por estudiantes de la **Universidad Tecnológica de Tula-Tepeji**
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto es de propósito educativo y está bajo licencia [MIT](LICENSE).
 
 ---
 
-## 📞 Contacto
+## Contacto
 
-- 📧 Email: [tu-email@example.com]
-- 🔗 LinkedIn: [Tu LinkedIn]
-- 🐙 GitHub: [@tuusuario](https://github.com/tuusuario)
+- Email: [tu-email@example.com]
+- LinkedIn: [Tu LinkedIn]
+- GitHub: [@tuusuario](https://github.com/tuusuario)
 
 ---
 
 <div align="center">
 
-**Hecho con ❤️ en México** 🇲🇽
+**Hecho con  en México**
 
 Preservando la cultura artesanal a través de la tecnología
 
