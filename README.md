@@ -256,6 +256,8 @@ Diseñar, desarrollar e implementar una plataforma web para la comercialización
 ## 📚 Documentación
 
 Documentación completa disponible en:
+- [Arquitectura del proyecto](docs/ARQUITECTURA.md)
+- [Variables de entorno de ejemplo](.env.example)
 - Justificación de frameworks (Frontend/Backend)
 - Casos de uso y diagramas
 - Arquitectura y estructura de datos
