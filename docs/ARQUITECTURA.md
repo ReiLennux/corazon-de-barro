@@ -1,4 +1,4 @@
-# 🏗️ Arquitectura de Corazón de Barro
+# Arquitectura de Corazón de Barro
 
 <div align="center">
 
@@ -11,7 +11,7 @@
 
 Corazón de Barro es una aplicación frontend en React que sigue una separación por capas inspirada en arquitectura limpia: presentación, dominio, infraestructura y configuración. El backend y la pasarela de pagos se consumen a través de un gateway HTTP.
 
-## 🗺️ Flujo general
+## Flujo general
 
 ```mermaid
 flowchart LR
@@ -25,7 +25,7 @@ flowchart LR
 
 El flujo de una pantalla es: página → hook → caso de uso → repositorio/API → gateway. Las respuestas del backend se normalizan en los casos de uso y las páginas consumen estado y acciones de los hooks.
 
-## 📂 Capas
+## Capas
 
 ```text
 src/
@@ -60,7 +60,7 @@ src/
 | `presentation` | Páginas, componentes, hooks de estado y protección de rutas |
 | `config` | Constantes de cookies y configuración compartida |
 
-## 🗺️ Rutas
+## Rutas
 
 | Ruta | Acceso | Página | Descripción |
 | --- | --- | --- | --- |
@@ -78,14 +78,14 @@ src/
 
 `ProtectedRoute` valida el rol con `useUserRole` sobre el token guardado en cookies. Si no hay rol o no coincide con `allowedRoles`, redirige a `/unauthorized`. Las rutas desconocidas y `/` redirigen a `/home`.
 
-## 🔐 Autenticación y sesión
+## Autenticación y sesión
 
 - `setAuthCookies` guarda las cookies de sesión tras el login (expiración de 1 día, `secure` y `sameSite: Strict`).
 - Los repositorios de `infrastructure/repositories/auth/` leen cookies, decodifican el JWT y obtienen los roles del claim `http://schemas.microsoft.com/ws/2008/06/identity/claims/role`.
 - Las peticiones autenticadas envían `Authorization: Bearer <token>` y `Ocp-Apim-Subscription-Key`.
 - El registro usa `/register-user` y el login `/login`; las credenciales se validan antes de enviar la petición.
 
-## ⚙️ Configuración y entorno
+## Configuración y entorno
 
 Vite expone variables con prefijo `VITE_`:
 
@@ -109,7 +109,7 @@ Prefijos de API consumidos bajo `VITE_API_URL`:
 | Pedidos | `/order/api/Order` | `infrastructure/api/order/order.api.js` |
 | Dashboard | `/dashboard/api/dashboard` | `infrastructure/api/dashboard/dashboard.api.js` |
 
-## 🧩 Módulos funcionales
+## Módulos funcionales
 
 ### Carrito, pedidos y pagos
 
@@ -128,7 +128,7 @@ Prefijos de API consumidos bajo `VITE_API_URL`:
 
 Los hooks están agrupados por dominio en `presentation/hooks/`: `Auth`, `Cart`, `Dashboard`, `Order`, `Products` y `Products/images`. Cada hook encapsula carga, error y acciones, y las páginas no llaman a `fetch` directamente cuando existe un caso de uso intermedio.
 
-## 🛠️ Stack
+## Stack
 
 - React 19, Vite 7 y React Router 7.
 - Tailwind CSS 4, Material UI 7, Flowbite y Emotion.
@@ -138,7 +138,7 @@ Los hooks están agrupados por dominio en `presentation/hooks/`: `Auth`, `Cart`,
 - ESLint 9 y Prettier.
 - `zustand` y `axios` figuran en `package.json`; el estado visible se gestiona con hooks y las peticiones usan `fetch`.
 
-## 🚀 Scripts y despliegue
+## Scripts y despliegue
 
 | Script | Comando | Descripción |
 | --- | --- | --- |
@@ -157,7 +157,7 @@ El workflow `.github/workflows/deploy.yml` se ejecuta en `push` y `pull_request`
 
 Secretos usados: `VITE_PUBLISHABLE_KEY_QA`, `VITE_PUBLISHABLE_KEY_PROD`, `AZURE_STATIC_WEB_APPS_API_TOKEN_QA` y `AZURE_STATIC_WEB_APPS_API_TOKEN_PROD`.
 
-## 📌 Alcance
+## Alcance
 
 - No hay pruebas unitarias ni de integración configuradas.
 - El registro no crea sesión automáticamente; el usuario debe iniciar sesión después.
